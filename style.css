@@ -40,9 +40,40 @@ body {
     text-shadow: 0.3rem 0.4rem 0.2rem rgba(0, 0, 0, 0.487);
     background-image: url('Images/MainPage/Background.png');
     background-size: cover;
-    background-attachment: fixed;
+    background-attachment: scroll;
+}
+
+.CheckerBackground {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-size: 50rem;
+    opacity: 15%;
+    pointer-events: none;
+    background-image: url('Images/MainPage/TopCheckerBackground.png');
+    background-repeat: repeat;
     animation: SlideUp 20s linear infinite;
 }
+
+.TopCheckerBackground {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background-size: 25rem;
+    opacity: 30%;
+    pointer-events: none;
+    background-image: url('Images/MainPage/TopCheckerBackground.png');
+    background-repeat: repeat;
+    animation: SlideUp 30s linear infinite;
+}
+
+.top-bar > a,
+.top-bar .menu {
+    position: relative;
+    z-index: 2;
+}
+
+
 
 h2 {
     margin-bottom: 0;
@@ -75,7 +106,7 @@ p {
     font-family: 'Fredoka', Arial, Helvetica, sans-serif;
     font-size: clamp(1rem, 2.2vw, 1.25rem);
     color: rgb(255, 0, 81);
-    -webkit-text-stroke: clamp(0.12rem, 0.5vw, 0.3rem) white;
+    -webkit-text-stroke: clamp(0.02rem, 0.5vw, 0.1rem) white;
     paint-order: stroke fill;
     margin: 0;
 }
@@ -91,6 +122,7 @@ p {
 
 .top-bar {
     display: flex;
+    overflow: hidden;
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
@@ -102,11 +134,7 @@ p {
     top: 0;
     z-index: 100;
     background-image: url('Images/MainPage/TopBarBackground.png');
-    background-size: 100vw;
-    background-repeat: repeat;
-    overflow: hidden;
-    font-size: clamp(1.1rem, 2.5vw, 1.44rem);
-    animation: SlideUp 60s linear infinite;
+    background-size: cover;
 }
 
 .top-bar a { 
@@ -114,6 +142,13 @@ p {
     text-decoration: none; 
     margin-left: clamp(0.5rem, 2vw, 1rem); 
 }
+
+.top-bar > a,
+.top-bar .menu {
+    position: relative;
+    z-index: 1;
+}
+
 
 @keyframes SlideUp {
     from {
