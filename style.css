@@ -54,11 +54,11 @@ h2 {
 
 h3 {
     font-family: 'Fredoka', Arial, Helvetica, sans-serif;
-    margin-bottom: 0;
+    margin-bottom: clamp(0.5rem, 2vw, 1rem);
     color: rgb(255, 0, 81);
     -webkit-text-stroke: clamp(0.15rem, 0.6vw, 0.3rem) white;
     paint-order: stroke fill;
-    font-size: clamp(1.25rem, 3.5vw, 0.6rem);
+    font-size: clamp(0.3rem, 3.5vw, 1.25rem);
 }
 
 li {
