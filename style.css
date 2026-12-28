@@ -35,22 +35,21 @@ a:active {
 
 body {
     margin: 0;
-    overflow-x: hidden; /* Prevents rotated elements from causing sideways scroll */
+    overflow-x: hidden;
     font-family: 'Cherish', Arial, Helvetica, sans-serif;
     text-shadow: 0.3rem 0.4rem 0.2rem rgba(0, 0, 0, 0.487);
     background-image: url('Images/MainPage/Background.png');
-    background-size: cover; /* Changed from 100% so it doesn't stretch awkwardly on tall phones */
+    background-size: cover;
     background-attachment: fixed;
     animation: SlideUp 20s linear infinite;
 }
 
-/* Fluid headings and strokes using clamp(min, preferred, max) */
 h2 {
     margin-bottom: 0;
     color: rgb(255, 0, 81);
     -webkit-text-stroke: clamp(0.2rem, 1vw, 0.5rem) white;
     paint-order: stroke fill;
-    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-size: clamp(1.5rem, 8vw, 2.5rem);
 }
 
 h3 {
@@ -59,7 +58,7 @@ h3 {
     color: rgb(255, 0, 81);
     -webkit-text-stroke: clamp(0.15rem, 0.6vw, 0.3rem) white;
     paint-order: stroke fill;
-    font-size: clamp(1.25rem, 3.5vw, 1.75rem);
+    font-size: clamp(1.25rem, 3.5vw, 0.6rem);
 }
 
 li {
